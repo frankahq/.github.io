@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>飞机大战</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    canvas {
+      border: 2px solid #44f;
+      background: #000;
+    }
+    #game-container {
+      text-align: center;
+    }
+    #score {
+      margin-top: 10px;
+      font-size: 24px;
+    }
+    #start-btn {
+      margin-top: 10px;
+      padding: 10px 20px;
+      font-size: 18px;
+      background: #0a0;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas" width="480" height="640"></canvas>
+    <div id="score">得分: 0</div>
+    <button id="start-btn" onclick="startGame()">开始游戏</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
